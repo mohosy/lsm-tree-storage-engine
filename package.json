@@ -1,0 +1,28 @@
+{
+  "name": "lsm-tree-storage-engine",
+  "version": "1.0.0",
+  "description": "Educational LSM-tree storage engine with WAL, SSTables, bloom filters, and compaction, implemented in TypeScript.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "test": "npm run build && node --test dist/**/*.test.js"
+  },
+  "keywords": [
+    "lsm-tree",
+    "storage-engine",
+    "sstable",
+    "bloom-filter",
+    "wal",
+    "typescript"
+  ],
+  "author": "Mo Shirmohammadi",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
